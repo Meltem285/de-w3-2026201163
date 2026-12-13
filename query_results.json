@@ -1,0 +1,258 @@
+{
+  "a": {
+    "columns": [
+      "branch_name",
+      "year",
+      "month",
+      "event_count",
+      "revenue"
+    ],
+    "first_rows": [
+      [
+        "Nəsimi",
+        2026,
+        1,
+        710,
+        35324.299999999996
+      ],
+      [
+        "Xətai",
+        2026,
+        1,
+        761,
+        39437.04999999999
+      ],
+      [
+        "Yasamal",
+        2026,
+        1,
+        760,
+        38348.399999999994
+      ],
+      [
+        "Nəsimi",
+        2026,
+        2,
+        801,
+        40634.020000000004
+      ],
+      [
+        "Xətai",
+        2026,
+        2,
+        760,
+        39064.11
+      ]
+    ]
+  },
+  "b": {
+    "columns": [
+      "year",
+      "month",
+      "item_id",
+      "title",
+      "revenue",
+      "revenue_rank"
+    ],
+    "first_rows": [
+      [
+        2026,
+        1,
+        215,
+        "kurs_215",
+        1274.28,
+        1
+      ],
+      [
+        2026,
+        1,
+        253,
+        "kurs_253",
+        1094.1699999999998,
+        2
+      ],
+      [
+        2026,
+        1,
+        123,
+        "kurs_123",
+        1065.69,
+        3
+      ],
+      [
+        2026,
+        2,
+        84,
+        "kurs_84",
+        1495.3000000000002,
+        1
+      ],
+      [
+        2026,
+        2,
+        23,
+        "kurs_23",
+        1341.9,
+        2
+      ]
+    ]
+  },
+  "c": {
+    "columns": [
+      "branch_name",
+      "year",
+      "month",
+      "revenue",
+      "previous_revenue",
+      "growth_percent"
+    ],
+    "first_rows": [
+      [
+        "Nəsimi",
+        2026,
+        1,
+        35324.29999999999,
+        null,
+        null
+      ],
+      [
+        "Nəsimi",
+        2026,
+        2,
+        40634.020000000004,
+        35324.29999999999,
+        15.03
+      ],
+      [
+        "Nəsimi",
+        2026,
+        3,
+        37737.75,
+        40634.020000000004,
+        -7.13
+      ],
+      [
+        "Nəsimi",
+        2026,
+        4,
+        38337.36,
+        37737.75,
+        1.59
+      ],
+      [
+        "Nəsimi",
+        2026,
+        5,
+        37385.42,
+        38337.36,
+        -2.48
+      ]
+    ]
+  },
+  "d": {
+    "columns": [
+      "item_id",
+      "title",
+      "category"
+    ],
+    "first_rows": [],
+    "count": 0
+  },
+  "e": {
+    "columns": [
+      "branch_name",
+      "scd2_revenue",
+      "scd1_revenue",
+      "absolute_difference"
+    ],
+    "first_rows": [
+      [
+        "Nəsimi",
+        465905.45999999874,
+        461294.1699999989,
+        4611.289999999863
+      ],
+      [
+        "Xətai",
+        429114.3599999977,
+        433174.6399999979,
+        -4060.2800000002026
+      ],
+      [
+        "Yasamal",
+        386141.31999999896,
+        386692.3299999989,
+        -551.0099999999511
+      ]
+    ]
+  },
+  "scd_versions": {
+    "columns": [
+      "person_id",
+      "person_key",
+      "name",
+      "branch",
+      "plan",
+      "effective_from",
+      "effective_to",
+      "is_current"
+    ],
+    "first_rows": [
+      [
+        36,
+        36,
+        "tələbə_36",
+        "Yasamal",
+        "standart",
+        "2026-01-01",
+        "2026-09-01",
+        false
+      ],
+      [
+        36,
+        801,
+        "tələbə_36",
+        "Xətai",
+        "premium",
+        "2026-09-01",
+        "2026-10-01",
+        false
+      ],
+      [
+        36,
+        802,
+        "tələbə_36",
+        "Yasamal",
+        "standart",
+        "2026-10-01",
+        null,
+        true
+      ],
+      [
+        526,
+        526,
+        "tələbə_526",
+        "Xətai",
+        "premium",
+        "2026-01-01",
+        "2026-09-01",
+        false
+      ],
+      [
+        526,
+        840,
+        "tələbə_526",
+        "Yasamal",
+        "standart",
+        "2026-09-01",
+        "2026-10-01",
+        false
+      ]
+    ],
+    "count": 6
+  },
+  "f": {
+    "before": "╭─ Summary ───────────╮\n│ Total Time: 0.0075s │\n│ Data Read: 262.1 kB │\n╰─────────────────────╯\n╭─ Projection ─────────────────────────────╮\n│ Projections:                             │\n│ __internal_decompress_string(#0), #1     │\n│ 1 row                                0µs │\n╰─────────────────────┬────────────────────╯\n╭─ Perfect Hash Group By ──────────────────╮\n│ Groups: #0                               │\n│ Aggregates: sum(#1)                      │\n│ 1 row                                0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Projection ────────┚┖───────────────────╮\n│ Projections: category, revenue           │\n│ 6,401 rows                           0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Projection ────────┚┖───────────────────╮\n│ Projections:                             │\n│ #0,                                      │\n│ __internal_compress_string_utinyint(#1)  │\n│ 6,401 rows                           0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Hash Join ─────────┚┖───────────────────╮\n│ Join Type: INNER                         │\n│ Conditions: item_key = item_key          │\n│ 6,401 rows                           0µs │\n╰─────────────────────┰┰───────────────────╯\n                      ┃┠────────────────────────────────────╮\n╭─ Table Scan ────────┚┖───────────────────╮  ╭─ Table Scan ┴─────────────╮\n│ Table: star.main.fact_event              │  │ Table: star.main.dim_item │\n│ Type: Sequential Scan                    │  │ Type: Index Scan          │\n│ Projections: item_key, revenue           │  │ Projections: item_key,    │\n│ Dynamic Filters:                         │  │              category     │\n│ optional: item_key IN PRF(item_key)      │  │ Filters: category = 'A'   │\n│ Row Groups Scanned: 1 / 1                │  │ Row Groups Scanned: 0 / 1 │\n│ 6,401 rows                           0µs │  │ 77 rows               0µs │\n╰──────────────────────────────────────────╯  ╰───────────────────────────╯\n",
+    "after": "╭─ Summary ───────────╮\n│ Total Time: 0.0027s │\n╰─────────────────────╯\n╭─ Projection ─────────────────────────────╮\n│ Projections:                             │\n│ __internal_decompress_string(#0), #1     │\n│ 1 row                                0µs │\n╰─────────────────────┬────────────────────╯\n╭─ Perfect Hash Group By ──────────────────╮\n│ Groups: #0                               │\n│ Aggregates: sum(#1)                      │\n│ 1 row                                0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Projection ────────┚┖───────────────────╮\n│ Projections: category, revenue           │\n│ 6,401 rows                           0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Projection ────────┚┖───────────────────╮\n│ Projections:                             │\n│ #0,                                      │\n│ __internal_compress_string_utinyint(#1)  │\n│ 6,401 rows                           0µs │\n╰─────────────────────┒┎───────────────────╯\n╭─ Hash Join ─────────┚┖───────────────────╮\n│ Join Type: INNER                         │\n│ Conditions: item_key = item_key          │\n│ 6,401 rows                           0µs │\n╰─────────────────────┰┰───────────────────╯\n                      ┃┠────────────────────────────────────╮\n╭─ Table Scan ────────┚┖───────────────────╮  ╭─ Table Scan ┴─────────────╮\n│ Table: star.main.fact_event              │  │ Table: star.main.dim_item │\n│ Type: Sequential Scan                    │  │ Type: Index Scan          │\n│ Projections: item_key, revenue           │  │ Projections: item_key,    │\n│ Dynamic Filters:                         │  │              category     │\n│ optional: item_key IN PRF(item_key)      │  │ Filters: category = 'A'   │\n│ Row Groups Scanned: 1 / 1                │  │ Row Groups Scanned: 0 / 1 │\n│ 6,401 rows                           0µs │  │ 77 rows               0µs │\n╰──────────────────────────────────────────╯  ╰───────────────────────────╯\n"
+  }
+}
