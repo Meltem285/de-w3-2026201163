@@ -1,0 +1,9 @@
+KAĞIZ ÜZƏRİNDƏ ULDUZ SXEMİ ÜÇÜN:
+
+1. Ad, soyad: Rahim və tələbə ID: 2026201163 küncdə əl yazısı ilə yazılsın.
+2. Tarix: 2026-12-14 əl yazısı ilə yazılsın.
+3. Fact table: fact_event mərkəzdə çəkilsin.
+4. Dim tables: dim_person, dim_item, dim_branch, dim_date ən azı 3 dim daxil olacaq.
+5. Birinci və xarici açarlar, PK/FK nişanları şəkildə görünməlidir.
+6. Dənəvərlik: bir event_id üçün bir fakt sətri.
+7. Şəkil skan edilib star_schema_handwritten.jpg adı ilə repoya əlavə edilsin.
