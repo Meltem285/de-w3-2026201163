@@ -1,0 +1,42 @@
+erDiagram
+    FACT_EVENT {
+        int event_id PK
+        int person_key FK
+        int item_key FK
+        int branch_key FK
+        int date_key FK
+        int quantity
+        double revenue
+    }
+    DIM_PERSON {
+        int person_key PK
+        int person_id
+        string name
+        string branch
+        string plan
+        date effective_from
+        date effective_to
+        boolean is_current
+    }
+    DIM_ITEM {
+        int item_key PK
+        int item_id
+        string title
+        string category
+        double price
+    }
+    DIM_BRANCH {
+        int branch_key PK
+        string branch_name
+    }
+    DIM_DATE {
+        int date_key PK
+        date full_date
+        int year
+        int month
+        int day
+    }
+    DIM_PERSON ||--o{ FACT_EVENT : "SCD2 person"
+    DIM_ITEM ||--o{ FACT_EVENT : "contains"
+    DIM_BRANCH ||--o{ FACT_EVENT : "event branch"
+    DIM_DATE ||--o{ FACT_EVENT : "occurs"
