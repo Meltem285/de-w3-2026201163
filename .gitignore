@@ -1,0 +1,7 @@
+*.csv
+*.jsonl
+*.parquet
+*.duckdb
+__pycache__/
+.venv/
+*.pyc
